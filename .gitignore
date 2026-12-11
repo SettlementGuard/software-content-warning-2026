@@ -1,0 +1,8 @@
+# pyfa-8ac5f5
+target/
+bin/
+*.lock.bak
+Thumbs.db
+*.log
+*.exe
+# vyd6-dfaa
