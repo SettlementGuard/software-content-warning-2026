@@ -1,0 +1,7 @@
+[package]
+name = "software_content_warning_2026"
+version = "0.3.5"
+edition = "2021"
+
+[dependencies]
+# gbgk-1c0d
